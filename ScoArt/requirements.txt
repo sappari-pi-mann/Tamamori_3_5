@@ -1,0 +1,17 @@
+# ScoArt - Stage 1-5 Dependencies
+# Python 3.13 / macOS compatible stable versions
+numpy>=2.1.0,<3.0.0
+pillow>=11.0.0,<12.0.0
+opencv-python>=4.10.0.84,<5.0.0
+matplotlib>=3.9.2,<4.0.0
+pytest>=8.3.0,<9.0.0
+MIDIUtil>=1.2.1,<2.0.0
+streamlit==1.68.0
+openai>=1.60.0,<4.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# Optional audio/music tools (not required for core pipeline):
+# scipy
+# librosa
+# music21
+# pretty_midi
