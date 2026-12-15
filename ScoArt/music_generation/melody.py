@@ -226,7 +226,7 @@ def generate_melody_track(
             vel = max(35, min(118, vel))
 
             # Long final phrase note breathes slightly longer
-            len_mult = 0.95 if is_phrase_end and slot_idx == len(slots) - 1 else note_len_ratio
+            len_mult = 0.75 if is_phrase_end and slot_idx == len(slots) - 1 else note_len_ratio
             note_dur = max(0.22, dur_b * len_mult)
 
             events.append(
