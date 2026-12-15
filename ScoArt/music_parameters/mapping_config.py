@@ -157,8 +157,8 @@ class MappingConfig:
 
     # BPM bounds and multi-feature weights
     min_bpm: int = 52
-    max_bpm: int = 160
-    base_bpm: float = 92.0
+    max_bpm: int = 240
+    base_bpm: float = 140.0
     bpm_weights: dict[str, float] = field(
         default_factory=lambda: {
             "emotion_arousal": 28.0,
