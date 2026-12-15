@@ -232,7 +232,7 @@ def main() -> None:
         base_bpm = st.slider(
             "基準テンポ (Base BPM)",
             min_value=70,
-            max_value=120,
+            max_value=240,
             value=int(DEFAULT_CONFIG.base_bpm),
             step=2,
         )
